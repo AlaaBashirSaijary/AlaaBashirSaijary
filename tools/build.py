@@ -82,6 +82,11 @@ PAGES['guide_data'] = {'path': 'guides/protect-patient-data/', 'src': 'guide_dat
 PAGES['guide_paper'] = {'path': 'guides/paper-to-clinic-app/', 'src': 'guide_paper.html', 'og': 'og-clinic', 'kind': 'article', 'meta': {
     'en': ('From Paper Notebook to Clinic Program: A Practical Plan', 'A seven-step plan to move a working clinic from a paper notebook to a clinic program safely: import lists, exam forms, parallel run, training.'),
     'ar': ('من دفتر الورق إلى برنامج العيادة: خطة عملية', 'خطة من سبع خطوات لنقل عيادة تعمل من الدفتر الورقي إلى برنامج عيادة بأمان: ما يُنقل والاستيراد ونموذج الفحص والتشغيل المتوازي والأقفال والتدريب.')}}
+PAGES['think'] = {'path': 'how-i-think/', 'src': 'think.html', 'og': 'og-home', 'kind': 'article', 'meta': {
+    'en': ('How I Think as an Engineer | Alaa Saijary',
+           'Six engineering habits behind my apps, with decision records that name their cost: offline-first, least access, designing for failure.'),
+    'ar': ('كيف أفكّر كمهندسة | ألاء سيجري',
+           'ست عادات هندسية وراء تطبيقاتي وأنظمتي مع سجل قرارات يسمّي كلفة كل قرار: العمل دون إنترنت، وأقل وصول، والتصميم للفشل، ومقايضات صريحة.')}}
 CRUMB = {'en': 'Home', 'ar': 'الرئيسية'}
 CLINIC_NAME = {'en': 'Aayadati: clinic management app', 'ar': 'عيادتي: تطبيق إدارة العيادات'}
 PAGE_NAME = {'clinic': CLINIC_NAME, 'school': {'en': 'Education ERP: school management system', 'ar': 'نظام Education ERP لإدارة المدارس'}}
@@ -180,8 +185,10 @@ def localize(html, lang):
         el['alt'] = el['data-alt-' + lang]
     for el in soup.find_all(attrs={'data-ph-' + lang: True}):
         el['placeholder'] = el['data-ph-' + lang]
+    for el in soup.find_all(attrs={'data-label-' + lang: True}):
+        el['data-label'] = el['data-label-' + lang]
     for el in soup.find_all(True):
-        for attr in [a for a in el.attrs if a in ('data-en', 'data-ar') or a.startswith('data-href-') or a.startswith('data-alt-') or a.startswith('data-ph-')]:
+        for attr in [a for a in el.attrs if a in ('data-en', 'data-ar') or a.startswith('data-href-') or a.startswith('data-alt-') or a.startswith('data-ph-') or a.startswith('data-label-')]:
             del el.attrs[attr]
     return soup
 
