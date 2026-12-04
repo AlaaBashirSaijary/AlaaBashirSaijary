@@ -553,3 +553,21 @@ html:not(.js) .brief{display:none}
 .guide h2{font-size:clamp(1.4rem,3vw,1.8rem);margin:34px 0 10px;color:var(--deep)}
 .guide h2:first-child{margin-top:0}
 .guide .checks{margin:10px 0 6px}
+
+/* how I think */
+.dec .see{margin-top:8px}
+.dec .see a{color:var(--rose-ink);font-weight:700}
+.tblwrap{overflow-x:auto;margin-top:24px;border-radius:18px;border:1px solid var(--line);background:#fff}
+.dtable{width:100%;border-collapse:collapse;min-width:640px}
+.dtable th{background:var(--deep);color:#fff;text-align:start;padding:14px 18px;font-weight:700}
+.dtable td{padding:14px 18px;border-top:1px solid var(--line);vertical-align:top;line-height:1.7;color:var(--ink)}
+.dtable td:first-child{font-weight:700;color:var(--deep)}
+.dtable td:nth-child(2){color:var(--mute)}
+@media(max-width:700px){
+ .dtable{min-width:0}
+ .dtable thead{display:none}
+ .dtable,.dtable tbody,.dtable tr,.dtable td{display:block;width:100%}
+ .dtable tr{border-top:1px solid var(--line);padding:10px 0}
+ .dtable td{border:0;padding:6px 16px}
+ .dtable td::before{content:attr(data-label);display:block;font-size:.78rem;font-weight:700;color:var(--rose-ink);margin-bottom:2px}
+}
