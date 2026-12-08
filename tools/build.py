@@ -33,9 +33,9 @@ DEFAULT_WA = {'en': 'Hello Alaa, I visited your website and would like to talk.'
 PAGES = {
     'home': {'path': '', 'src': 'home.html', 'og': 'og-home', 'meta': {
         'en': ('Alaa Saijary | Flutter & Laravel Developer in Syria',
-               'Computer engineer and mobile app developer in Syria. Flutter apps and Laravel web solutions: Lirati, Manhaj Hayah and Aayadati. See my work and download my CV.'),
+               'Computer engineer and mobile app developer in Syria. Flutter apps and Laravel web solutions: Lirati, Manhaj Hayah and Aayadati. See my work and projects.'),
         'ar': ('ألاء سيجري | مطوّرة تطبيقات Flutter وLaravel في سوريا',
-               'ألاء سيجري مهندسة حاسوب ومطوّرة تطبيقات موبايل من سوريا. أبني تطبيقات Flutter وحلول Laravel مثل Lirati ومنهج حياة وعيادتي. اطّلع على أعمالي وسيرتي.')}},
+               'ألاء سيجري مهندسة حاسوب ومطوّرة تطبيقات موبايل من سوريا. أبني تطبيقات Flutter وحلول Laravel مثل Lirati ومنهج حياة وعيادتي. اطّلع على أعمالي ومشاريعي.')}},
     'clinic': {'path': 'clinic-manager/', 'src': 'clinic.html', 'og': 'og-clinic', 'kind': 'product',
                'wa': {'en': "Hello, I'd like to know more about the Aayadati clinic app and try the free version.",
                       'ar': 'مرحباً، أريد معرفة المزيد عن تطبيق عيادتي وتجربة النسخة المجانية.'}, 'meta': {
@@ -164,7 +164,6 @@ def rel_links(lang, page):
         '{{privacy}}': home + 'privacy/' if page != 'legal' else './',
         '{{other}}': (root + out_dir(other, page)) or './',
         '{{other_lang}}': other,
-        '{{cv}}': root + ('cv/Alaa-Saijary-CV.pdf' if lang == 'en' else 'cv/Alaa-Saijary-CV-ar.pdf'),
     }
 
 
@@ -375,9 +374,6 @@ def main():
     shutil.copy(SRC / 'style.css', OUT / 'style.css')
     shutil.copy(SRC / 'site.js', OUT / 'site.js')
     shutil.copytree(ROOT / 'assets', OUT / 'assets')
-    (OUT / 'cv').mkdir()
-    for pdf in (ROOT / 'cv').glob('*.pdf'):
-        shutil.copy(pdf, OUT / 'cv' / pdf.name)
     (OUT / '.nojekyll').write_text('')
     for f in ROOT.glob('google*.html'):  # Search Console ownership verification files
         shutil.copy(f, OUT / f.name)
