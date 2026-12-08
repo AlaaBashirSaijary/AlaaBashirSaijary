@@ -571,3 +571,14 @@ html:not(.js) .brief{display:none}
  .dtable td{border:0;padding:6px 16px}
  .dtable td::before{content:attr(data-label);display:block;font-size:.78rem;font-weight:700;color:var(--rose-ink);margin-bottom:2px}
 }
+
+/* achievements */
+.achv{padding-block:clamp(56px,8vw,96px)}
+.achgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.ach{background:var(--blush);border-radius:20px;padding:24px 26px;display:grid;gap:6px;align-content:start}
+.ach strong{font:800 clamp(2rem,4vw,2.8rem)/1.1 var(--head);color:var(--deep)}
+.ach span{color:var(--mute);line-height:1.6}
+@media(max-width:1000px){.achgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.achgrid{grid-template-columns:1fr}}
+.ach strong{unicode-bidi:isolate}
+[dir=rtl] .ach strong{direction:ltr;text-align:right}
