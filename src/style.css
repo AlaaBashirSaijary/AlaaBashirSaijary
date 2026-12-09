@@ -582,3 +582,5 @@ html:not(.js) .brief{display:none}
 @media(max-width:560px){.achgrid{grid-template-columns:1fr}}
 .ach strong{unicode-bidi:isolate}
 [dir=rtl] .ach strong{direction:ltr;text-align:right}
+
+.pcard .tags span{direction:ltr;unicode-bidi:isolate}
