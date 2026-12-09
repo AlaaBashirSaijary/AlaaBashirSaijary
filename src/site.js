@@ -168,7 +168,7 @@
     var f = b.getAttribute('data-f');
     bar.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); });
     cards.forEach(function (c) {
-      var show = f === 'all' || c.getAttribute('data-cat') === f;
+      var show = f === 'all' || (c.getAttribute('data-cat') || '').split(' ').indexOf(f) > -1;
       c.hidden = !show;
       if (show) c.classList.add('in');
     });
