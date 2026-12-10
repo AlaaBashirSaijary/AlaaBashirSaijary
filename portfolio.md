@@ -30,7 +30,7 @@
 📱 تطبيق قرآن وأذكار بميزات متقدمة:  
 - Quran reader offline + prayer times notifications.  
 - Built with: **Flutter, Firebase, Provider**.  
-- **500+ مستخدم**.  
+
 🔗 [GitHub](https://github.com/AlaaBashirSaijary/quran-app)  
 
 ### Salon Booking App (Flutter)  

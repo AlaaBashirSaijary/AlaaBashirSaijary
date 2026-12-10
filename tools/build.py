@@ -68,9 +68,9 @@ PAGES['case_school'] = {'path': 'work/education-erp/', 'src': 'case_school.html'
            'كيف صمّمتُ Education ERP: عربي أولاً وأربعة أدوار ونسخة وقاعدة بيانات منفصلة لكل مدرسة ورسائل للأهل عبر طابور مسجّل. بُني بـ Laravel 11 وLivewire.')}}
 PAGES['case_manhaj'] = {'path': 'work/manhaj-hayah/', 'src': 'case_manhaj.html', 'og': 'og-home', 'kind': 'article', 'meta': {
     'en': ('Manhaj Hayah Case Study: Offline Quran App | Alaa Saijary',
-           'How I built Manhaj Hayah, a free offline Android app for the Quran, prayer times and azkar with no ads or trackers. Flutter, 500+ active users.'),
+           'How I built Manhaj Hayah, a free offline Android app for the Quran, prayer times and azkar with no ads or trackers. Built with Flutter.'),
     'ar': ('دراسة حالة: تطبيق منهج حياة للقرآن | ألاء سيجري',
-           'كيف بنيتُ منهج حياة، تطبيق أندرويد مجاني يعمل دون إنترنت للقرآن ومواقيت الصلاة والأذكار، بلا إعلانات ولا متتبّعات. Flutter وأكثر من 500 مستخدم.')}}
+           'كيف بنيتُ منهج حياة، تطبيق أندرويد مجاني يعمل دون إنترنت للقرآن ومواقيت الصلاة والأذكار، بلا إعلانات ولا متتبّعات. بُني بـ Flutter.')}}
 PAGES['case_clinic'] = {'path': 'work/aayadati/', 'src': 'case_clinic.html', 'og': 'og-clinic', 'kind': 'article', 'meta': {
     'en': ('Aayadati Case Study: Offline Clinic App | Alaa Saijary',
            'How I built Aayadati: an offline Arabic clinic app with local data, a customizable exam form, Arabic PDF prescriptions and data safety nets. Flutter.'),
