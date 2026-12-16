@@ -209,7 +209,7 @@ def json_ld(soup, lang, page):
             {'@type': 'WebSite', '@id': SITE + '#website', 'url': SITE, 'name': 'Alaa Saijary',
              'inLanguage': ['en', 'ar'], 'publisher': person},
             {'@type': 'Person', '@id': SITE + '#person', 'name': 'Alaa Bashir Saijary',
-             'alternateName': ['ألاء بشير سيجري', 'ألاء سيجري', 'Alaa Saijary', 'Alaa Basher Saijary'],
+             'alternateName': ['ألاء بشير سيجري', 'ألاء سيجري', 'آلاء سيجري', 'الاء سيجري', 'Alaa Saijary', 'Alaa Basher Saijary'],
              'jobTitle': ROLE[lang], 'url': SITE, 'description': desc,
              'sameAs': [LINKEDIN, GITHUB, INSTAGRAM, FACEBOOK, MOSTAQL, BAAEED, MANHAJ, CLINIC_SITE],
              'knowsAbout': ['Flutter', 'Dart', 'Laravel', 'PHP', 'Angular', 'React', 'Python', 'Firebase', 'REST APIs',
