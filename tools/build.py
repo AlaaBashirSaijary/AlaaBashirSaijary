@@ -19,6 +19,7 @@ LINKEDIN = 'https://www.linkedin.com/in/alaa-basher-saijary-b48002378/'
 GITHUB = 'https://github.com/AlaaBashirSaijary'
 INSTAGRAM = 'https://www.instagram.com/alaacoder/'
 MOSTAQL = 'https://mostaql.com/u/AlaaSaijary'
+BAAEED = 'https://baaeed.com/u/alaasaijari'
 FACEBOOK = 'https://www.facebook.com/share/1DXeFyQ8Qy/'
 MANHAJ = 'https://alaabashirsaijary.github.io/manhaj-hayah/'
 CLINIC_SITE = 'https://alaabashirsaijary.github.io/ClinicManagerFlutter/'
@@ -207,14 +208,15 @@ def json_ld(soup, lang, page):
         graph += [
             {'@type': 'WebSite', '@id': SITE + '#website', 'url': SITE, 'name': 'Alaa Saijary',
              'inLanguage': ['en', 'ar'], 'publisher': person},
-            {'@type': 'Person', '@id': SITE + '#person', 'name': 'Alaa Bashir Saijary', 'alternateName': 'ألاء بشير سيجري',
+            {'@type': 'Person', '@id': SITE + '#person', 'name': 'Alaa Bashir Saijary',
+             'alternateName': ['ألاء بشير سيجري', 'ألاء سيجري', 'Alaa Saijary', 'Alaa Basher Saijary'],
              'jobTitle': ROLE[lang], 'url': SITE, 'description': desc,
-             'sameAs': [LINKEDIN, GITHUB, INSTAGRAM, FACEBOOK, MOSTAQL, MANHAJ, CLINIC_SITE],
+             'sameAs': [LINKEDIN, GITHUB, INSTAGRAM, FACEBOOK, MOSTAQL, BAAEED, MANHAJ, CLINIC_SITE],
              'knowsAbout': ['Flutter', 'Dart', 'Laravel', 'PHP', 'Angular', 'React', 'Python', 'Firebase', 'REST APIs',
                             'Cybersecurity', 'Mobile app development'],
              'knowsLanguage': ['Arabic', 'English', 'Turkish'],
              'alumniOf': {'@type': 'CollegeOrUniversity', 'name': 'University of Aleppo'},
-             'address': {'@type': 'PostalAddress', 'addressCountry': 'SY'}},
+             'address': {'@type': 'PostalAddress', 'addressLocality': 'Aleppo', 'addressCountry': 'SY'}},
             {'@type': 'ProfilePage', '@id': url + '#page', 'url': url, 'name': title, 'inLanguage': lang,
              'mainEntity': person, 'isPartOf': {'@id': SITE + '#website'}},
             {'@type': 'MobileApplication', 'name': 'Lirati', 'url': 'https://lirati.app/invite',
