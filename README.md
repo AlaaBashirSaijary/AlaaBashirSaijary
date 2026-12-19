@@ -7,7 +7,7 @@
 📫 How to reach me: alaabashersaijary@gmail.com
 😄 Pronouns: she/her
 ⚡ Fun fact: I love exploring new technologies and enjoy hiking on the weekends!
-💼 LinkedIn: https://www.linkedin.com/in/alaa-basher-saijary-b48002378/
+💼 LinkedIn: https://www.linkedin.com/in/alaa-saijary/
 📂 Portfolio: [portfolio.md](portfolio.md)
 🌐 Website: https://alaabashirsaijary.github.io/AlaaBashirSaijary/
 📄 CV: [English](cv/Alaa-Saijary-CV.pdf) · [العربية](cv/Alaa-Saijary-CV-ar.pdf)

@@ -53,4 +53,4 @@
 
 ## 📬 Contact Me  
 - ✉️ Email: alaabashersaijary@gmail.com  
-- 💼 LinkedIn: [Alaa Saijary](https://www.linkedin.com/in/alaa-basher-saijary-b48002378/)
+- 💼 LinkedIn: [Alaa Saijary](https://www.linkedin.com/in/alaa-saijary/)

@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parent.parent
 SRC, OUT = ROOT / 'src', ROOT / '_site'
 SITE = 'https://alaabashirsaijary.github.io/AlaaBashirSaijary/'
-LINKEDIN = 'https://www.linkedin.com/in/alaa-basher-saijary-b48002378/'
+LINKEDIN = 'https://www.linkedin.com/in/alaa-saijary/'
 GITHUB = 'https://github.com/AlaaBashirSaijary'
 INSTAGRAM = 'https://www.instagram.com/alaacoder/'
 MOSTAQL = 'https://mostaql.com/u/AlaaSaijary'
