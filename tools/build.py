@@ -376,6 +376,7 @@ def main():
     shutil.copy(SRC / 'style.css', OUT / 'style.css')
     shutil.copy(SRC / 'site.js', OUT / 'site.js')
     shutil.copytree(ROOT / 'assets', OUT / 'assets')
+    shutil.copytree(ROOT / 'roshta', OUT / 'roshta')  # free prescription tool (static, client-side)
     (OUT / '.nojekyll').write_text('')
     for f in ROOT.glob('google*.html'):  # Search Console ownership verification files
         shutil.copy(f, OUT / f.name)
@@ -391,6 +392,7 @@ def main():
             alts += '    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>\n' % page_url('en', page)
             prio = '1.0' if page == 'home' and lang == 'en' else '0.9' if page == 'home' else '0.3' if page == 'legal' else '0.7' if page == 'collaborate' or PAGES[page].get('kind') == 'article' else '0.8'
             urls.append('  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n    <priority>%s</priority>\n%s  </url>' % (page_url(lang, page), day, prio, alts))
+    urls.append('  <url>\n    <loc>%sroshta/</loc>\n    <lastmod>%s</lastmod>\n    <priority>0.8</priority>\n  </url>' % (SITE, day))
     (OUT / 'sitemap.xml').write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n%s\n</urlset>\n' % '\n'.join(urls), encoding='utf-8')
