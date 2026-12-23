@@ -15,7 +15,7 @@
 ### عيادتي | Aayadati: Clinic Manager (Flutter, iPad & Android)  
 💊 تطبيق لإدارة العيادات الطبية يعمل بلا إنترنت بالكامل وبواجهة عربية: سجلات المرضى، المواعيد، الوصفات، التقارير الطبية والمالية. قاعدة SQLite محلية وبنية Clean Architecture مع Riverpod.  
 - دفعة واحدة بلا اشتراك، وتجربة مجانية 14 يوماً.  
-🔗 [صفحة التطبيق](https://alaabashirsaijary.github.io/AlaaBashirSaijary/clinic-manager/) | [موقع المنتج](https://alaabashirsaijary.github.io/ClinicManagerFlutter/)  
+🔗 [صفحة التطبيق](https://alaabashirsaijary.github.io/AlaaBashirSaijary/clinic-manager/) | [موقع المنتج](https://alaabashirsaijary.github.io/ayadati-site/)  
 
 ### Lirati (Mobile, iOS & Android)  
 💸 تطبيق تحويلات مالية رقمية طوّرته في شركة Kaymn (2025): إرسال واستقبال وإدارة الرصيد، مصادقة آمنة وتحديثات فورية، ومنشور على App Store وGoogle Play.  

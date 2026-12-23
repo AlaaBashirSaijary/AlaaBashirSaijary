@@ -22,7 +22,7 @@ MOSTAQL = 'https://mostaql.com/u/AlaaSaijary'
 BAAEED = 'https://baaeed.com/u/alaasaijari'
 FACEBOOK = 'https://www.facebook.com/share/1DXeFyQ8Qy/'
 MANHAJ = 'https://alaabashirsaijary.github.io/manhaj-hayah/'
-CLINIC_SITE = 'https://alaabashirsaijary.github.io/ClinicManagerFlutter/'
+CLINIC_SITE = 'https://alaabashirsaijary.github.io/ayadati-site/'
 LANGS = ('en', 'ar')
 
 from urllib.parse import quote
