@@ -91,7 +91,7 @@ PAGES['think'] = {'path': 'how-i-think/', 'src': 'think.html', 'og': 'og-home', 
 CRUMB = {'en': 'Home', 'ar': 'الرئيسية'}
 CLINIC_NAME = {'en': 'Aayadati: clinic management app', 'ar': 'عيادتي: تطبيق إدارة العيادات'}
 PAGE_NAME = {'clinic': CLINIC_NAME, 'school': {'en': 'Education ERP: school management system', 'ar': 'نظام Education ERP لإدارة المدارس'}}
-ROLE = {'en': 'Mobile & Web Developer', 'ar': 'مطوّرة تطبيقات موبايل وويب'}
+ROLE = {'en': 'Flutter Developer', 'ar': 'مطوّرة Flutter'}
 APPS = {
     'clinic': {'name': 'Aayadati', 'alternateName': ['عيادتي', 'Clinic Manager'], 'applicationCategory': 'HealthApplication',
                'operatingSystem': 'iPadOS, Android', 'inLanguage': 'ar'},
