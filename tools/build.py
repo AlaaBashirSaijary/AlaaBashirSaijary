@@ -243,9 +243,10 @@ def json_ld(soup, lang, page):
     else:
         feats = [text(h) for h in soup.select('#features .fcard h3')]
         app = dict(APPS[page])
-        usd = [e['usd'] for e in PRICING.get('clinic' if page == 'clinic' else 'school', {}).values() if e.get('usd')]
-        if usd:
-            app['offers'] = {'@type': 'Offer', 'price': str(min(usd)), 'priceCurrency': 'USD', 'url': url + '#pricing'}
+        amts = [e for e in PRICING.get('clinic' if page == 'clinic' else 'school', {}).values() if isinstance(e, dict) and e.get('amount')]
+        if amts:
+            low = min(amts, key=lambda e: e['amount'])
+            app['offers'] = {'@type': 'Offer', 'price': str(low['amount']), 'priceCurrency': low.get('currency', 'SYP'), 'url': url + '#pricing'}
         graph += [
             {'@type': 'BreadcrumbList', 'itemListElement': [
                 {'@type': 'ListItem', 'position': 1, 'name': CRUMB[lang], 'item': page_url(lang, 'home')},

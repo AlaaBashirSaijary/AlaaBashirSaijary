@@ -1,21 +1,41 @@
 {
-  "_help": "Fill display_en / display_ar (text shown on the card), per_en / per_ar (small text beside the price) and usd (a number, used for search results). Leave display empty to show 'Ask for a quote'.",
+  "_help": "display_en / display_ar = text shown on the card, per_en / per_ar = small text beside it, amount = number in new Syrian pounds (SYP) for search results.",
   "clinic": {
     "license": {
-      "display_en": "$150",
-      "display_ar": "150$",
-      "per_en": "one-time payment",
-      "per_ar": "دفعة واحدة",
-      "usd": 150
+      "display_en": "SYP 20,000",
+      "display_ar": "20,000 ل.س",
+      "per_en": "per device, one-time",
+      "per_ar": "للجهاز، دفعة واحدة",
+      "amount": 20000,
+      "currency": "SYP"
     }
   },
   "school": {
     "license": {
-      "display_en": "$400",
-      "display_ar": "400$",
-      "per_en": "one-time payment",
-      "per_ar": "دفعة واحدة",
-      "usd": 400
+      "display_en": "From SYP 50,000",
+      "display_ar": "من 50,000 ل.س",
+      "per_en": "per year",
+      "per_ar": "بالسنة",
+      "amount": 50000,
+      "currency": "SYP"
+    },
+    "basic": {
+      "display_en": "SYP 50,000",
+      "display_ar": "50,000 ل.س",
+      "per_en": "per year",
+      "per_ar": "بالسنة"
+    },
+    "complete": {
+      "display_en": "SYP 70,000",
+      "display_ar": "70,000 ل.س",
+      "per_en": "per year",
+      "per_ar": "بالسنة"
+    },
+    "premium": {
+      "display_en": "SYP 110,000",
+      "display_ar": "110,000 ل.س",
+      "per_en": "per year",
+      "per_ar": "بالسنة"
     }
   }
 }
