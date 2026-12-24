@@ -354,7 +354,7 @@ footer a:hover{color:#fff}
 .dash .nav{background:var(--deep);display:grid;align-content:start;gap:10px;padding:14px 12px}
 .dash .nav b{height:8px;border-radius:5px;background:rgba(255,255,255,.35)}
 .dash .nav b:first-child{background:var(--rose)}
-.dash .pane{padding:14px;display:grid;grid-template-rows:auto 1fr;gap:12px}
+.dash .pane{padding:14px;display:grid;grid-template-rows:1fr;gap:12px}
 .dash .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .dash .tiles div{background:var(--blush);border-radius:10px;padding:8px 10px}
 .dash .tiles em{font:800 1.15rem var(--head);color:var(--deep);font-style:normal}
