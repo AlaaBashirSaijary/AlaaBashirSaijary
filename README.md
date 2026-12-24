@@ -10,10 +10,10 @@
 - 🕌 **[Quran](https://github.com/AlaaBashirSaijary/Quran)**: free offline Quran, prayer and azkar app in Flutter
 
 ## 🛠 Stack
-**Mobile:** Flutter, Dart, GetX, offline storage, Firebase
-**Backend:** Laravel, PHP, REST APIs, MySQL
-**DevOps:** Docker, GitHub Actions, CI/CD
-**Also:** Angular, React, Python
+- **Mobile:** Flutter, Dart, GetX, offline storage, Firebase
+- **Backend:** Laravel, PHP, REST APIs, MySQL
+- **DevOps:** Docker, GitHub Actions, CI/CD
+- **Also:** Angular, React, Python
 
 ## 💼 Work with me
 Flutter apps from idea to store release, adding features or fixing bugs in an existing app, and Laravel APIs for them.
