@@ -238,7 +238,7 @@ def json_ld(soup, lang, page):
         if PAGES[page]['path'].startswith('guides/'):
             graph.append({'@type': 'Article', 'headline': title, 'description': desc, 'inLanguage': lang, 'url': url,
                           'datePublished': '2026-11-24', 'dateModified': '2026-11-24',
-                          'author': {'@type': 'Person', '@id': SITE + '#person', 'name': 'Alaa Bashir Saijary'},
+                          'author': {'@type': 'Person', '@id': SITE + '#person', 'name': 'Alaa Bashir Saijary', 'url': SITE},
                           'mainEntityOfPage': url})
     else:
         feats = [text(h) for h in soup.select('#features .fcard h3')]
@@ -253,13 +253,14 @@ def json_ld(soup, lang, page):
             {'@type': 'WebPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': lang,
              'isPartOf': {'@id': SITE + '#website'}, 'about': {'@id': url + '#app'}},
             dict({'@type': 'SoftwareApplication', '@id': url + '#app', 'description': desc, 'url': url, 'featureList': feats,
-                  'author': {'@type': 'Person', '@id': SITE + '#person', 'name': 'Alaa Bashir Saijary'}}, **app),
+                  'author': {'@type': 'Person', '@id': SITE + '#person', 'name': 'Alaa Bashir Saijary', 'url': SITE}}, **app),
         ]
     if page == 'school':
         graph.append({'@type': 'VideoObject', 'name': 'Education ERP: school management system demo' if lang == 'en' else 'عرض نظام Education ERP لإدارة المدارس',
                       'description': 'A two-minute screen recording of the Education ERP interactive demo with Arabic voice-over.' if lang == 'en' else 'تسجيل شاشة مدته دقيقتان للعرض التفاعلي لنظام Education ERP بتعليق صوتي عربي.',
-                      'thumbnailUrl': SITE + 'assets/school-demo-poster.jpg', 'uploadDate': '2026-10-11', 'duration': 'PT2M10S',
-                      'contentUrl': SITE + 'assets/school-demo-ar.mp4', 'inLanguage': 'ar', 'author': person})
+                      'thumbnailUrl': SITE + 'assets/school-demo-poster.jpg', 'uploadDate': '2026-10-11T12:00:00+03:00', 'duration': 'PT2M10S',
+                      'contentUrl': SITE + 'assets/school-demo-ar.mp4', 'inLanguage': 'ar',
+                      'author': {'@type': 'Person', '@id': SITE + '#person', 'name': 'Alaa Bashir Saijary', 'url': SITE}})
     if faq:
         graph.append({'@type': 'FAQPage', 'mainEntity': faq})
     return {'@context': 'https://schema.org', '@graph': graph}
