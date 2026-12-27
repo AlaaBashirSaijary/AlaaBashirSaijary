@@ -33,7 +33,7 @@ DEFAULT_WA = {'en': 'Hello Alaa, I visited your website and would like to talk.'
               'ar': 'مرحباً ألاء، زرت موقعك وأود التحدث معك.'}
 PAGES = {
     'home': {'path': '', 'src': 'home.html', 'og': 'og-home', 'meta': {
-        'en': ('Alaa Saijary | Flutter & Laravel Developer in Syria',
+        'en': ('Alaa Saijary (ألاء سيجري) | Flutter & Laravel Developer in Syria',
                'Computer engineer and mobile app developer in Syria. Flutter apps and Laravel web solutions: Lirati, Manhaj Hayah and Aayadati. See my work and projects.'),
         'ar': ('ألاء سيجري | مطوّرة تطبيقات Flutter وLaravel في سوريا',
                'ألاء سيجري مهندسة حاسوب ومطوّرة تطبيقات موبايل من سوريا. أبني تطبيقات Flutter وحلول Laravel مثل Lirati ومنهج حياة وعيادتي. اطّلع على أعمالي ومشاريعي.')}},
@@ -216,7 +216,7 @@ def json_ld(soup, lang, page):
                             'Cybersecurity', 'Mobile app development'],
              'knowsLanguage': ['Arabic', 'English', 'Turkish'],
              'alumniOf': {'@type': 'CollegeOrUniversity', 'name': 'University of Aleppo'},
-             'address': {'@type': 'PostalAddress', 'addressLocality': 'Aleppo', 'addressCountry': 'SY'}},
+             'address': {'@type': 'PostalAddress', 'addressCountry': 'SY'}},
             {'@type': 'ProfilePage', '@id': url + '#page', 'url': url, 'name': title, 'inLanguage': lang,
              'mainEntity': person, 'isPartOf': {'@id': SITE + '#website'}},
             {'@type': 'MobileApplication', 'name': 'Lirati', 'url': 'https://lirati.app/invite',
